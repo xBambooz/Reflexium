@@ -15,7 +15,7 @@ $script:Headers = $null
 $script:Session = $null
 
 function Connect-Session([int]$Port = 25631) {
-	$path = "C:\Users\user\source\repos\mc-agent-harness\instances\$Port\session.json"
+	$path = "$env:USERPROFILE\source\repos\mc-agent-harness\instances\$Port\session.json"
 	$s = Get-Content -Raw -LiteralPath $path | ConvertFrom-Json
 	$script:Session = $s
 	$script:Base = "http://127.0.0.1:$($s.port)"

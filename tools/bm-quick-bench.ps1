@@ -19,13 +19,13 @@ param(
     [switch]$Diagnostics,
     [switch]$Trace,
     # Benchmark Mod scene the FPS Lab freezes as its standard (route plus world). Copied read-only into the run's data directory.
-    [string]$SceneSource = 'C:\Users\user\Documents\Minecraft FPS Lab\baseline\scene',
+    [string]$SceneSource = "$env:USERPROFILE\Documents\Minecraft FPS Lab\baseline\scene",
     [string]$Modes,
     [ValidateRange(1,5)][int]$Passes = 3,
     [ValidateRange(0,60)][int]$WarmupSeconds = 10,
     [int]$Port = 25601,
-    [string]$Harness = 'C:\Users\user\source\repos\mc-agent-harness',
-    [string]$BenchmarkJar = 'C:\Users\user\source\repos\Benchmark Mod\build\libs\benchmark-mod-1.0.0.jar',
+    [string]$Harness = "$env:USERPROFILE\source\repos\mc-agent-harness",
+    [string]$BenchmarkJar = "$env:USERPROFILE\source\repos\Benchmark Mod\build\libs\benchmark-mod-1.0.0.jar",
     [string]$JavaHome = 'C:\Program Files\GraalVM\graalvm-jdk-25.0.4+7.1',
     [switch]$SelfCheck
 )

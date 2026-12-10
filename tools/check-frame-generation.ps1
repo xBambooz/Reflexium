@@ -1,5 +1,5 @@
 param(
-    [string]$Session = 'C:\Users\user\source\repos\mc-agent-harness\instances\25601\session.json',
+    [string]$Session = "$env:USERPROFILE\source\repos\mc-agent-harness\instances\25601\session.json",
     [string]$Output = (Join-Path $PSScriptRoot '..\build\frame-generation-check.json')
 )
 $ErrorActionPreference = 'Stop'

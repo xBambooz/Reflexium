@@ -10,7 +10,7 @@ and is never started in normal play or from the release jar's defaults.
 ## Quick start
 
 For unattended testing on the second monitor, use the standalone harness at
-`C:\Users\user\source\repos\mc-agent-harness`. Its launcher injects the test mod without changing
+`%USERPROFILE%\source\repos\mc-agent-harness`. Its launcher injects the test mod without changing
 this project's dependencies and exposes authenticated screenshot, camera, world and window commands
 through HTTP or MCP. See that repository's `README.md`. Reflexium registers a `reflexium` endpoint
 and a status contributor when the harness is active. No debug port is needed for this integration.

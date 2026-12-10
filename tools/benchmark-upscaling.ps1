@@ -88,7 +88,7 @@ $fgExpect = @{
 # ---------------------------------------------------------------------------------------------------
 # Harness and Reflexium access
 
-$session = Get-Content (Join-Path 'C:\Users\user\source\repos\mc-agent-harness\instances' "$Port\session.json") -Raw | ConvertFrom-Json
+$session = Get-Content (Join-Path "$env:USERPROFILE\source\repos\mc-agent-harness\instances" "$Port\session.json") -Raw | ConvertFrom-Json
 $base = "http://127.0.0.1:$Port"
 $http = New-Object System.Net.Http.HttpClient
 $http.Timeout = [TimeSpan]::FromSeconds(300)

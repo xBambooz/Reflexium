@@ -11,7 +11,7 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $PSScriptRoot
-$session = Get-Content "C:\Users\user\source\repos\mc-agent-harness\instances\$Port\session.json" -Raw | ConvertFrom-Json
+$session = Get-Content "$env:USERPROFILE\source\repos\mc-agent-harness\instances\$Port\session.json" -Raw | ConvertFrom-Json
 $headers = @{ Authorization = "Bearer $($session.token)" }
 function Call-Harness([string]$Endpoint, [hashtable]$Data = @{}) {
     $r = Invoke-RestMethod "http://127.0.0.1:$Port/$Endpoint" -Method Post -Headers $headers -ContentType application/json -Body ($Data | ConvertTo-Json -Compress) -TimeoutSec 120

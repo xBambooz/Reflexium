@@ -205,7 +205,7 @@ The requested reference is `1000 / (measured native ms at the mode's render reso
 
 ## Reproducing
 
-Launch with `mc-agent-harness/tools/launch.ps1`, not the MCP launch call. Use `-RunDirectory C:\Users\user\source\repos\Reflexium\run -Width 1920 -Height 1080 -Monitor secondary`, join the test world, disable the Vitrail pack and set Reflex On, VSync off, unlimited FPS.
+Launch with `mc-agent-harness/tools/launch.ps1`, not the MCP launch call. Use `-RunDirectory <repo>\run -Width 1920 -Height 1080 -Monitor secondary`, join the test world, disable the Vitrail pack and set Reflex On, VSync off, unlimited FPS.
 
 ```powershell
 .\tools\measure-per-frame.ps1 -Label example -Paths optimized
